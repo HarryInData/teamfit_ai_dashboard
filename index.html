@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NuroSign — AI Sign Language Recognition</title>
+  <meta name="description" content="Real-time AI sign language translation for seamless communication. Break the silence with NuroSign." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="navbar__logo" id="nav-logo">
+      <svg class="navbar__logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <circle cx="16" cy="16" r="14" stroke="url(#logoGrad)" stroke-width="2.5"/>
+        <path d="M12 22V14c0-2.2 1.8-4 4-4s4 1.8 4 4v1" stroke="url(#logoGrad)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M20 15v-2c0-1.1.9-2 2-2" stroke="url(#logoGrad)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 16c-1.1 0-2-.9-2-2" stroke="url(#logoGrad)" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="16" cy="21" r="1.5" fill="#2dd4a8"/>
+        <defs>
+          <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32">
+            <stop stop-color="#2dd4a8"/>
+            <stop offset="1" stop-color="#14b8a6"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span class="navbar__logo-text">NuroSign</span>
+    </a>
+    <ul class="navbar__links" id="nav-links">
+      <li><a href="#features" class="navbar__link" id="nav-features">Features</a></li>
+      <li><a href="#how-it-works" class="navbar__link" id="nav-how">How it works</a></li>
+      <li><a href="#pricing" class="navbar__link" id="nav-pricing">Pricing</a></li>
+      <li><a href="#about" class="navbar__link" id="nav-about">About</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <a href="#login" class="navbar__link navbar__link--login" id="nav-login">Log in</a>
+      <a href="#signup" class="btn btn--sm btn--primary" id="nav-signup">Get started</a>
+    </div>
+    <button class="navbar__burger" id="nav-burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <!-- Geometric grid background -->
+    <div class="hero__grid" aria-hidden="true"></div>
+
+    <!-- Floating particles -->
+    <div class="hero__particles" aria-hidden="true">
+      <span class="particle particle--1"></span>
+      <span class="particle particle--2"></span>
+      <span class="particle particle--3"></span>
+      <span class="particle particle--4"></span>
+      <span class="particle particle--5"></span>
+      <span class="particle particle--6"></span>
+    </div>
+
+    <div class="hero__container">
+      <!-- LEFT: Copy -->
+      <div class="hero__content">
+        <div class="hero__badge" id="hero-badge">
+          <span class="hero__badge-dot"></span>
+          AI-Powered Recognition
+        </div>
+
+        <h1 class="hero__headline" id="hero-headline">
+          Breaking the silence,<br />
+          <span class="hero__headline-accent">one gesture</span> at a time.
+        </h1>
+
+        <p class="hero__subtitle" id="hero-subtitle">
+          Real-time AI sign language translation for seamless communication.
+        </p>
+
+        <div class="hero__ctas" id="hero-ctas">
+          <a href="#try" class="btn btn--primary btn--lg" id="cta-try">
+            <span>Try it free</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#demo" class="btn btn--ghost btn--lg" id="cta-demo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            <span>Watch demo</span>
+          </a>
+        </div>
+
+        <div class="hero__stats" id="hero-stats">
+          <div class="hero__stat">
+            <span class="hero__stat-number">50+</span>
+            <span class="hero__stat-label">Sign languages</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">99.2%</span>
+            <span class="hero__stat-label">Accuracy</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">&lt;50ms</span>
+            <span class="hero__stat-label">Latency</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Animated hand gesture -->
+      <div class="hero__visual" id="hero-visual">
+        <div class="hero__hand-wrapper">
+          <!-- Glow rings -->
+          <div class="hero__glow-ring hero__glow-ring--1" aria-hidden="true"></div>
+          <div class="hero__glow-ring hero__glow-ring--2" aria-hidden="true"></div>
+          <div class="hero__glow-ring hero__glow-ring--3" aria-hidden="true"></div>
+
+          <!-- ASL Letter A hand SVG -->
+          <svg class="hero__hand-svg" id="hand-svg" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="handGlow" x1="100" y1="50" x2="300" y2="480">
+                <stop offset="0%" stop-color="#2dd4a8"/>
+                <stop offset="50%" stop-color="#14b8a6"/>
+                <stop offset="100%" stop-color="#0d9488"/>
+              </linearGradient>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="4" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+              <filter id="glowStrong">
+                <feGaussianBlur stdDeviation="8" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Wrist / Palm base -->
+            <path class="hand-path hand-path--palm" 
+                  d="M150 440 C140 400, 130 360, 135 320 C138 290, 145 270, 155 250 
+                     C165 235, 180 220, 200 215 
+                     C220 210, 245 215, 260 225 
+                     C275 235, 280 260, 278 290 
+                     C276 320, 270 360, 265 440"
+                  stroke="url(#handGlow)" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)"/>
+
+            <!-- Wrist line detail -->
+            <path class="hand-path hand-path--wrist1" 
+                  d="M155 420 C170 415, 230 415, 258 420"
+                  stroke="url(#handGlow)" stroke-width="1.5" stroke-linecap="round" opacity="0.5" filter="url(#glow)"/>
+            <path class="hand-path hand-path--wrist2" 
+                  d="M158 405 C175 400, 225 400, 255 405"
+                  stroke="url(#handGlow)" stroke-width="1.5" stroke-linecap="round" opacity="0.4" filter="url(#glow)"/>
+
+            <!-- Index finger (curled into fist) -->
+            <path class="hand-path hand-path--index" 
+                  d="M175 250 C172 235, 170 215, 172 195 
+                     C174 180, 180 170, 188 168 
+                     C196 166, 202 175, 204 188 
+                     C206 200, 205 220, 200 240"
+                  stroke="url(#handGlow)" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)"/>
+
+            <!-- Index fingertip curl -->
+            <path class="hand-path hand-path--index-curl"
+                  d="M172 195 C168 180, 175 165, 188 168"
+                  stroke="url(#handGlow)" stroke-width="2" stroke-linecap="round" filter="url(#glow)"/>
+
+            <!-- Middle finger (curled) -->
+            <path class="hand-path hand-path--middle" 
+                  d="M200 240 C198 225, 197 205, 200 185 
+                     C203 170, 210 160, 218 158 
+                     C226 156, 232 165, 232 178 
+                     C232 190, 228 215, 222 235"
+                  stroke="url(#handGlow)" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)"/>
+
+            <!-- Middle fingertip curl -->
+            <path class="hand-path hand-path--middle-curl"
+                  d="M200 185 C198 168, 208 155, 218 158"
+                  stroke="url(#handGlow)" stroke-width="2" stroke-linecap="round" filter="url(#glow)"/>
+
+            <!-- Ring finger (curled) -->
+            <path class="hand-path hand-path--ring" 
+                  d="M222 235 C224 218, 228 200, 233 185 
+                     C238 170, 245 162, 252 164 
+                     C259 166, 260 178, 257 192 
+                     C254 206, 248 225, 242 240"
+                  stroke="url(#handGlow)" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)"/>
+
+            <!-- Ring fingertip curl -->
+            <path class="hand-path hand-path--ring-curl"
+                  d="M233 185 C236 170, 246 160, 252 164"
+                  stroke="url(#handGlow)" stroke-width="2" stroke-linecap="round" filter="url(#glow)"/>
+
+            <!-- Pinky finger (curled) -->
+            <path class="hand-path hand-path--pinky" 
+                  d="M242 245 C246 232, 252 218, 258 205 
+                     C264 192, 270 186, 275 190 
+                     C280 194, 278 206, 273 218 
+                     C268 230, 260 245, 255 255"
+                  stroke="url(#handGlow)" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)"/>
+
+            <!-- Thumb (extended upward alongside fist — ASL 'A') -->
+            <path class="hand-path hand-path--thumb" 
+                  d="M155 250 C148 240, 138 225, 132 210 
+                     C126 195, 125 180, 130 168 
+                     C135 156, 145 152, 152 155 
+                     C159 158, 162 168, 160 180"
+                  stroke="url(#handGlow)" stroke-width="3" stroke-linecap="round" filter="url(#glowStrong)"/>
+
+            <!-- Thumb tip -->
+            <circle class="hand-path hand-path--thumb-tip" cx="130" cy="168" r="5" 
+                    fill="#2dd4a8" opacity="0.8" filter="url(#glowStrong)"/>
+
+            <!-- Knuckle highlights -->
+            <circle class="hand-detail" cx="188" cy="168" r="3" fill="#2dd4a8" opacity="0.5" filter="url(#glow)"/>
+            <circle class="hand-detail" cx="218" cy="158" r="3" fill="#2dd4a8" opacity="0.5" filter="url(#glow)"/>
+            <circle class="hand-detail" cx="252" cy="164" r="3" fill="#2dd4a8" opacity="0.5" filter="url(#glow)"/>
+            <circle class="hand-detail" cx="275" cy="190" r="3" fill="#2dd4a8" opacity="0.4" filter="url(#glow)"/>
+
+            <!-- Palm crease lines -->
+            <path class="hand-path hand-path--crease1" 
+                  d="M165 280 C180 270, 210 265, 240 275"
+                  stroke="url(#handGlow)" stroke-width="1" stroke-linecap="round" opacity="0.3" filter="url(#glow)"/>
+            <path class="hand-path hand-path--crease2" 
+                  d="M160 305 C185 295, 220 293, 250 300"
+                  stroke="url(#handGlow)" stroke-width="1" stroke-linecap="round" opacity="0.25" filter="url(#glow)"/>
+
+            <!-- Recognition bracket overlay -->
+            <rect class="hand-path hand-path--bracket" 
+                  x="105" y="135" width="195" height="330" rx="16"
+                  stroke="#2dd4a8" stroke-width="1.5" stroke-dasharray="12 6" fill="none" opacity="0.25" filter="url(#glow)"/>
+
+            <!-- Label -->
+            <text class="hand-label" x="200" y="130" text-anchor="middle" fill="#2dd4a8" font-family="Inter, sans-serif" font-size="14" font-weight="600" opacity="0.7" filter="url(#glow)">
+              ASL — Letter A
+            </text>
+            <!-- Confidence -->
+            <text class="hand-label hand-label--conf" x="200" y="148" text-anchor="middle" fill="#2dd4a8" font-family="Inter, sans-serif" font-size="11" opacity="0.5">
+              Confidence: 99.7%
+            </text>
+          </svg>
+
+          <!-- Scanning line -->
+          <div class="hero__scan-line" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" id="scroll-indicator">
+      <span class="hero__scroll-text">Scroll to explore</span>
+      <div class="hero__scroll-track">
+        <div class="hero__scroll-thumb"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spacer so scroll indicator works -->
+  <section style="height:100vh;background:#060f0b;"></section>
+
+  <script src="index.js"></script>
+</body>
+</html>
